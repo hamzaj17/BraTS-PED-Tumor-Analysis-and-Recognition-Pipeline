@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+*.png
+dataset_cv/
+*.pyc
+*.zip
+
+*.h5
+*.keras
+*.pkl
+*.npy
+*.csv
